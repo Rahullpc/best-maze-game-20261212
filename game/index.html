@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARUS BALIK — The Tide Maze</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #08303f; }
+  #game {
+    position: fixed; inset: 0; margin: auto;
+    width: min(100vw, calc(100vh * 16 / 9));
+    height: min(100vh, calc(100vw * 9 / 16));
+    display: block; touch-action: none; cursor: pointer;
+  }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="ARUS BALIK, The Tide Maze: layari Sampan Layar melewati lima kanal pasang-surut, kumpulkan kunci kuningan dan mutiara, hindari kepiting patroli, dan capai mercusuar di ujung tiap kanal. WASD atau panah untuk mendayung, klik air untuk berlayar ke sana, Shift dayung cepat, P jeda, M bisu, R ulang kanal."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
